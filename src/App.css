@@ -383,3 +383,9 @@ form .AddButtonSchedule{
 .TombolEdit .Edit:hover{
   background-color: aqua;
 }
+
+.pfp {
+  object-fit: cover; 
+  border-radius: 12px;
+
+}

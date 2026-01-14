@@ -4,8 +4,8 @@ import plus from "./img/plus.png"
 import { DragDropContext, Draggable} from 'react-beautiful-dnd';
 import { StrictModeDroppable as Droppable} from './droppableDnD.js';
 import admin from "./img/user.png"
-import foto from "./img/Ayanokouji.jpg"
-import facebook from "./img/facebook.png"
+import foto from "./img/myphoto.jpeg"
+import linkedin from "./img/linkedin.png"
 import ig from "./img/instagram.png"
 import github from "./img/github.png"
 
@@ -55,12 +55,15 @@ function Admin({className, handleClickAdminButton}){
       </div>
       <div className='AdminWrapper'>
         <h2>ABOUT AUTHOR</h2>
-        <img src={foto}/>
+        <img src={foto} className='pfp'/>
         <h3>Bagus Mustaqim</h3>
-        <p>Ampun puhh.... Masih pemula puhh. Saya masih kroco puh. Saya belum ada apa apanya dibandingkan sepuh sekalian</p>
+        <p>
+          Hello Everyone.... My Name is Bagus Mustaqim. I am from undergraduate physics major from Institut Teknologi Sepuluh Nopember.
+          I am a web developer enthushiast . This project is my first project that i developed on production. I only used reactJS, even with the style i still used vanilla CSS.
+        </p>
         <h3 className='follow'>Follow Me</h3>
         <div className='Sosmed'>
-          <a href='https://www.facebook.com/bagus.mustaqim.56?mibextid=ZbWKwL' target='blank'><img src={facebook} title='Facebook'/></a>
+          <a href='www.linkedin.com/in/bagus-mustaqim-1a858325b' target='blank'><img src={linkedin} title='Linkedin'/></a>
           <a href='https://www.instagram.com/bagustaqim_?igsh=ZWxwajlsbHl2dGlx'target='blank'><img src={ig} title='Instagram'/></a>
           <a href='https://github.com/Bagus135' target='blank'><img src={github} title="Github"/></a>
         </div> 
