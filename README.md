@@ -1,70 +1,71 @@
-# Getting Started with Create React App
+# Introduction
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This Repository is my first project that i've deployed on production. Only using ReactJS and Vanilla CSS.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 📋 Daily List
 
-### `npm start`
+**Daily List** is a simple **React-based web application** designed to help users manage their daily activities efficiently. The app allows users to create, organize, and prioritize tasks without requiring any login, as all data is stored directly in the browser using **local storage**.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🚀 Project Description
 
-### `npm test`
+Daily List helps users keep track of their daily tasks such as work, study, or personal activities. Each task includes a name, date, and description, and users can arrange their priority using a **drag-and-drop** interface. This application works as a lightweight personal task manager.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## ✨ Features
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- **No Login Required**  
+  All data is saved in the browser using local storage.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- **Daily List Management**  
+  Each activity includes:
+  - Activity name  
+  - Date  
+  - Description  
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- **Priority Management**  
+  Reorder tasks using **drag and drop** to set priorities.
 
-### `npm run eject`
+- **Full Control of Tasks**  
+  Users can:
+  - Add new tasks  
+  - Edit existing tasks  
+  - Delete tasks  
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+- **Search Feature**  
+  Filter and find tasks based on search input.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+---
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## 🛠️ Tech Stack
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+- **ReactJS**  
+- **Node JS ^v18.0**
+- **HTML & CSS**
 
-## Learn More
+---
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 📦 Installation & Running the App
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+1. Clone the repository:
+```bash
+git clone https://github.com/username/daily-list.git
+```
+2. Install Node Modules :
+```bash
+npm i
+```
+3. Running project :
+```bash
+npm start
+```
 
-### Code Splitting
+4. Open the browser :
+```
+http://localhost:3000/
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
